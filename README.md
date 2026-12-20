@@ -58,6 +58,7 @@
 ###### Classical QR Code Editing Tools
 
 - [QRBTF Classic](https://classic.qrbtf.com/) by [nhciao (ciaochaos)](https://github.com/ciaochaos) - With rich parametric styles, SVG-based QR code generation capabilities.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## Stable Diffusion Models and Extensions
 
